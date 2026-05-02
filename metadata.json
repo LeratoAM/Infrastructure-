@@ -1,0 +1,9 @@
+{
+  "name": "Amadiba Smart City Dashboard",
+  "description": "Enterprise-grade project dashboard for the Amadiba Smart City programme, featuring role-based views, GIS mapping, risk management, and UrbanGen AI reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
